@@ -21,13 +21,13 @@ jobs:
       - name: Tests
         run: pytest -q
       - name: Architecture scenarios
-        run: python evals/run_scenarios.py
+        run: python -m evals.run_scenarios
       - name: Held-out reproducibility suite
-        run: python evals/run_heldout.py
+        run: python -m evals.run_heldout
       - name: Minimal example
-        run: python examples/minimal.py
+        run: python -m examples.minimal
       - name: Complete example
-        run: python examples/complete.py
+        run: python -m examples.complete
       - name: Smoke run
         run: python run.py
       - name: Upload held-out results
